@@ -1,0 +1,180 @@
+Documentation Files
+documentation/API_DOCS.md
+markdown
+# Financial Dashboard API Documentation
+
+## Base URL
+`http://localhost:8000` or your deployed URL
+
+## Endpoints
+
+### GET /health
+Health check endpoint
+
+**Response:**
+```json
+{
+  "status": "healthy",
+  "timestamp": "2024-01-01T12:00:00.000Z"
+}
+GET /dashboard
+Get all dashboard data in a single call
+
+Parameters:
+
+tickers (optional): Comma-separated list of tickers
+
+news_limit (optional): Number of news items to return
+
+Response:
+
+json
+{
+  "stocks": [...],
+  "news": [...],
+  "signals": [...],
+  "timestamp": "2024-01-01T12:00:00.000Z"
+}
+GET /stocks/{ticker}
+Get stock data for a specific ticker
+
+Parameters:
+
+period (optional): Data period (default: "6mo")
+
+interval (optional): Data interval (default: "1d")
+
+GET /news
+Get financial news
+
+Parameters:
+
+limit (optional): Number of news items (default: 10)
+
+GET /signals/{ticker}
+Get trading signals for a ticker
+
+text
+
+### documentation/SETUP.md
+```markdown
+# Setup Guide
+
+## Prerequisites
+- Python 3.8+
+- Node.js 16+
+- npm or yarn
+
+## Backend Setup
+
+1. Navigate to backend directory:
+   ```bash
+   cd backend
+Create virtual environment:
+
+bash
+python -m venv venv
+Activate virtual environment:
+
+Windows: venv\Scripts\activate
+
+macOS/Linux: source venv/bin/activate
+
+Install dependencies:
+
+bash
+pip install -r requirements.txt
+Run the backend:
+
+bash
+python main.py
+Frontend Setup
+Navigate to frontend directory:
+
+bash
+cd frontend
+Install dependencies:
+
+bash
+npm install
+Run the frontend:
+
+bash
+npm run dev
+Open browser and navigate to http://localhost:3000
+
+Environment Variables
+Backend (.env)
+text
+DEBUG=true
+PORT=8000
+DATABASE_URL=sqlite:///./database.db
+NEWS_SOURCES=financial-express,moneycontrol
+CACHE_ENABLED=true
+Frontend (.env)
+text
+VITE_API_BASE=http://localhost:8000
+text
+
+### documentation/ARCHITECTURE.md
+```markdown
+# Architecture Overview
+
+## Tech Stack
+- **Backend**: FastAPI (Python)
+- **Frontend**: React + TypeScript + Vite
+- **Database**: SQLite
+- **Styling**: Tailwind CSS
+- **Charts**: Plotly.js
+
+## Data Flow
+1. Frontend makes API calls to backend
+2. Backend fetches market data from Yahoo Finance
+3. Backend scrapes news from financial websites
+4. Backend performs sentiment analysis on news
+5. Backend generates trading signals
+6. Backend caches responses for performance
+7. Frontend displays data with React components
+
+## Project Structure
+financial-dashboard-prototype/
+├── backend/ # FastAPI backend
+├── frontend/ # React frontend
+└── documentation/ # Project documentation
+
+text
+README.md
+markdown
+# Financial Dashboard Prototype
+
+A modern financial dashboard with real-time market data, news analysis, and trading signals.
+
+## Features
+- Real-time stock market data
+- Financial news with sentiment analysis
+- AI-powered trading signals
+- Responsive design
+- Technical indicators (RSI, MACD, EMA, Bollinger Bands)
+
+## Quick Start
+
+### Backend
+```bash
+cd backend
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+pip install -r requirements.txt
+python main.py
+Frontend
+bash
+cd frontend
+npm install
+npm run dev
+Open http://localhost:3000 to view the application.
+
+Documentation
+API Documentation
+
+Setup Guide
+
+Architecture

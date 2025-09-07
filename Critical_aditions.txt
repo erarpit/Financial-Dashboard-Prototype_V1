@@ -1,0 +1,89 @@
+The critical additions we are going to implement are:
+
+Demo Data Mode
+
+User Feedback Collection System
+
+Basic Analytics Dashboard (for demo purposes)
+
+Enhanced Error Handling for Demo Scenarios
+
+Simple Notification System
+
+We'll structure the new files and modifications as follows:
+
+Backend:
+
+Create backend/config/demo_config.py for demo configuration
+
+Create backend/services/demo_data.py for demo data generation
+
+Create backend/middleware/demo_middleware.py for demo error handling
+
+Create backend/models/feedback.py for user feedback model
+
+Modify backend/main.py to include feedback endpoint and demo mode initialization
+
+Frontend:
+
+Create frontend/src/hooks/useNotifications.ts for notification system
+
+Create frontend/src/components/NotificationCenter.tsx for displaying notifications
+
+Create frontend/src/components/Analytics.tsx for demo analytics
+
+Create frontend/src/components/FeedbackForm.tsx for user feedback collection
+
+Modify frontend/src/App.tsx to include NotificationCenter and feedback form
+
+Let's outline the changes:
+
+Backend Changes:
+
+backend/config/demo_config.py:
+
+Store demo configuration and toggle
+
+backend/services/demo_data.py:
+
+Generate demo data for stocks when in demo mode
+
+backend/middleware/demo_middleware.py:
+
+Middleware to handle errors and return demo data in demo mode
+
+backend/models/feedback.py:
+
+Pydantic model for feedback and database model for storing feedback
+
+backend/main.py:
+
+Add endpoint for submitting feedback
+
+Initialize demo mode from environment variable
+
+Frontend Changes:
+
+frontend/src/hooks/useNotifications.ts:
+
+A hook to manage notifications
+
+frontend/src/components/NotificationCenter.tsx:
+
+Component to display notifications
+
+frontend/src/components/Analytics.tsx:
+
+Component to display demo analytics (mock data)
+
+frontend/src/components/FeedbackForm.tsx:
+
+Form for users to submit feedback
+
+frontend/src/App.tsx:
+
+Include NotificationCenter and FeedbackForm
+
+We'll also update the documentation accordingly.
+
+Let's create the file structure for these additions.

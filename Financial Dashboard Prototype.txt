@@ -1,0 +1,55 @@
+financial-dashboard-prototype/
+├── backend/
+│   ├── main.py
+│   ├── requirements.txt
+│   ├── .env
+│   ├── services/
+│   │   ├── __init__.py
+│   │   ├── market_data.py
+│   │   ├── news_scraper.py
+│   │   ├── sentiment_analysis.py
+│   │   └── signals.py
+│   ├── models/
+│   │   ├── __init__.py
+│   │   ├── database.py
+│   │   └── schemas.py
+│   ├── utils/
+│   │   ├── __init__.py
+│   │   ├── helpers.py
+│   │   └── cache.py
+│   └── database.db
+├── frontend/
+│   ├── package.json
+│   ├── vite.config.ts
+│   ├── tailwind.config.js
+│   ├── postcss.config.js
+│   ├── index.html
+│   ├── src/
+│   │   ├── main.tsx
+│   │   ├── App.tsx
+│   │   ├── index.css
+│   │   ├── components/
+│   │   │   ├── Dashboard.tsx
+│   │   │   ├── StockChart.tsx
+│   │   │   ├── NewsFeed.tsx
+│   │   │   ├── NewsCard.tsx
+│   │   │   ├── Signals.tsx
+│   │   │   ├── TickerSelector.tsx
+│   │   │   └── LoadingSpinner.tsx
+│   │   ├── hooks/
+│   │   │   ├── useApi.ts
+│   │   │   ├── useStocks.ts
+│   │   │   └── useNews.ts
+│   │   ├── types/
+│   │   │   └── index.ts
+│   │   ├── api/
+│   │   │   └── index.ts
+│   │   └── utils/
+│   │       └── helpers.ts
+│   └── public/
+│       └── favicon.ico
+├── documentation/
+│   ├── API_DOCS.md
+│   ├── SETUP.md
+│   └── ARCHITECTURE.md
+└── README.md

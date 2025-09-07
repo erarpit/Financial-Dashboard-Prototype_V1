@@ -1,0 +1,79 @@
+financial-dashboard-prototype/
+├── backend/
+│   ├── main.py
+│   ├── requirements.txt
+│   ├── .env
+│   ├── config/                          # NEW: Configuration files
+│   │   ├── __init__.py
+│   │   ├── demo_config.py              # Demo-specific settings
+│   │   └── constants.py                # App constants
+│   ├── services/
+│   │   ├── __init__.py
+│   │   ├── market_data.py
+│   │   ├── news_scraper.py
+│   │   ├── sentiment_analysis.py
+│   │   ├── signals.py
+│   │   ├── demo_data.py                # NEW: Demo data generation
+│   │   └── fallback.py                 # NEW: API fallback system
+│   ├── models/
+│   │   ├── __init__.py
+│   │   ├── database.py
+│   │   ├── schemas.py
+│   │   └── feedback.py                 # NEW: User feedback model
+│   ├── middleware/                     # NEW: Custom middleware
+│   │   ├── __init__.py
+│   │   └── demo_middleware.py          # Demo error handling
+│   ├── utils/
+│   │   ├── __init__.py
+│   │   ├── helpers.py
+│   │   ├── cache.py
+│   │   ├── analytics.py                # NEW: Analytics utilities
+│   │   └── scalability_demo.py         # NEW: Scalability showcase
+│   └── database.db
+├── frontend/
+│   ├── package.json
+│   ├── vite.config.ts
+│   ├── tailwind.config.js
+│   ├── postcss.config.js
+│   ├── index.html
+│   ├── src/
+│   │   ├── main.tsx
+│   │   ├── App.tsx
+│   │   ├── index.css
+│   │   ├── components/
+│   │   │   ├── Dashboard.tsx
+│   │   │   ├── StockChart.tsx
+│   │   │   ├── NewsFeed.tsx
+│   │   │   ├── NewsCard.tsx
+│   │   │   ├── Signals.tsx
+│   │   │   ├── TickerSelector.tsx
+│   │   │   ├── LoadingSpinner.tsx
+│   │   │   ├── NotificationCenter.tsx  # NEW: Notification system
+│   │   │   ├── Analytics.tsx           # NEW: Demo analytics
+│   │   │   ├── FeedbackForm.tsx        # NEW: User feedback
+│   │   │   ├── PresentationMode.tsx    # NEW: Presentation toggle
+│   │   │   ├── BusinessImpact.tsx      # NEW: Business metrics
+│   │   │   └── InvestmentHighlights.tsx # NEW: Investor summary
+│   │   ├── hooks/
+│   │   │   ├── useApi.ts
+│   │   │   ├── useStocks.ts
+│   │   │   ├── useNews.ts
+│   │   │   ├── useNotifications.ts     # NEW: Notification hook
+│   │   │   ├── useDemoGuide.ts         # NEW: Demo guidance
+│   │   │   └── useAnalytics.ts         # NEW: Analytics tracking
+│   │   ├── types/
+│   │   │   └── index.ts
+│   │   ├── api/
+│   │   │   └── index.ts
+│   │   ├── utils/
+│   │   │   └── helpers.ts
+│   │   └── data/                       # NEW: Demo data
+│   │       └── demoStocks.ts           # Predefined demo data
+│   └── public/
+│       └── favicon.ico
+├── documentation/
+│   ├── API_DOCS.md
+│   ├── SETUP.md
+│   ├── ARCHITECTURE.md
+│   └── INVESTOR_PITCH.md               # NEW: Investor materials
+└── README.md
